@@ -1,0 +1,8 @@
+{
+  "name": "Rongtuli (রঙতুলি)",
+  "description": "Offline professional Android photo editor with non-destructive layers, multi-format export, on-device ML background removal & portrait retouching, collage maker, and passport photo studio.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
